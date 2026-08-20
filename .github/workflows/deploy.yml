@@ -52,4 +52,4 @@ jobs:
       - name: Verify live deployment
         run: |
           set -euo pipefail
-          curl --retry 5 --retry-delay 3 --fail --show-error --silent "https://omattic.w7s.cloud/bloub/" | grep -i "<title>bloub</title>"
+          curl --retry 5 --retry-delay 3 --fail --show-error --silent "https://omattic.w7s.cloud/bloub/" | grep -i "bloub, avatar SVG"
