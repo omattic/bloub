@@ -17,6 +17,10 @@ Current repository facts:
 
 Deploy the static Vite app through W7S from the Omattic fork.
 
+## Upstream PRs
+
+- `https://github.com/jeremy-prt/bloub/pull/13` proposes the portable W7S workflow, `w7s.json`, relative Vite base, and README instructions to the upstream repo.
+
 ## Known Issues
 
 - No custom domain has been configured.
